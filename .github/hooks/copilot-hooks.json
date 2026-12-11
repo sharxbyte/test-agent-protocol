@@ -1,0 +1,13 @@
+{
+  "version": 1,
+  "hooks": {
+    "sessionEnd": [
+      {
+        "type": "command",
+        "bash": "python .claude/run_tests.py",
+        "powershell": "python .claude\\run_tests.py",
+        "timeoutSec": 120
+      }
+    ]
+  }
+}

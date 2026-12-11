@@ -1,0 +1,5 @@
+.claude/test_errors.log
+.claude/test_queue.json
+.claude/lmstudio.env.ps1
+__pycache__/
+*.py[cod]
