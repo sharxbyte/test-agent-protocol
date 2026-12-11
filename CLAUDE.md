@@ -11,3 +11,7 @@
 - NEVER call `getTerminalOutput` or `awaitTerminal` in a loop to check on running background commands or workers.
 - Start background commands detached/async, or append test tasks to `.claude/test_queue.json`, and end your turn immediately.
 - Do not wait for test execution inside a turn; `.claude/test_errors.log` will be checked on the next turn or via `sessionEnd` hooks.
+
+## GitHub Authorship
+
+- Never add the assistant or Copilot as a GitHub contributor, commit author, or co-author. Do not add assistant `Co-authored-by` trailers.
