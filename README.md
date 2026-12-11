@@ -37,11 +37,19 @@ Run this from the target workspace root. These commands assume a clean target; f
 3. Start the LM Studio server on port `1234`.
 4. Copy `.claude\lmstudio.env.example.ps1` to `.claude\lmstudio.env.ps1` and set `LMSTUDIO_MODEL` to the exact model identifier shown in LM Studio. Set the base URL values too if your server uses a different address or port.
 
-To start the background watcher:
+To run the current queue once (the process exits after the batch, allowing an async chat command to hand control back):
 
 ```powershell
 & '.claude\start_local_worker.ps1'
 ```
+
+For a persistent watcher, opt in explicitly:
+
+```powershell
+& '.claude\start_local_worker.ps1' -Watch
+```
+
+For automatic return to chat, launch the one-shot command through the chat's asynchronous command runner. A separately opened terminal returns to its own prompt, not to the chat.
 
 ## Queue tests
 

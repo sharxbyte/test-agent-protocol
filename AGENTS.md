@@ -31,6 +31,7 @@ At takeover, read `HANDOFF.md`, `.claude/test_errors.log` if it exists, and `.cl
 - NEVER call `getTerminalOutput` or `awaitTerminal` in a loop to check on running background commands or workers.
 - Start background commands detached/async, or append test tasks to `.claude/test_queue.json`, and end your turn immediately.
 - Do not wait for test execution inside a turn; `.claude/test_errors.log` will be checked on the next turn or via `sessionEnd` hooks.
+- The local worker runs one queue batch and exits by default; use `-Watch` only when a persistent watcher is intended.
 
 ## GitHub Authorship
 
